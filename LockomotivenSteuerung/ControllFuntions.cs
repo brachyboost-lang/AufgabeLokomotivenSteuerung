@@ -23,9 +23,11 @@ namespace LockomotivenSteuerung
         // -----------------------------------------------------------------------
 
         public static TargetTrackControll? CheckTrackLength = (train, value) => { 
-                                                                                Console.WriteLine(train.Length <= value 
-                                                                                    ? $"OK\t- Lokomotive {train.Type} passt auf das Gleis ({train.Length}m)." 
-                                                                                    : $"X\t- Lokomotive {train.Type} passt NICHT auf das Gleis.\tBenötigt min. {train.Length}m."); 
+                                                                                Console.WriteLine(
+                                                                                    train.Length <= value 
+                                                                                        ? $"OK\t- Lokomotive {train.Type} passt auf das Gleis ({train.Length}m)." 
+                                                                                        : $"X\t- Lokomotive {train.Type} passt NICHT auf das Gleis.\tBenötigt min. {train.Length}m."
+                                                                                             ); 
                                                                                 };
                                                                                                                                     // ternäre operatoren ersetzen kein if-else, davor hatte ich: 
                                                                                                                                     //{ train.length <= value ? Console.WriteLine("passt") : Console.WriteLine("passt nicht") }
