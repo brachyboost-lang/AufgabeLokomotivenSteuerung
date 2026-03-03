@@ -22,7 +22,11 @@ namespace LockomotivenSteuerung
         // Delegate-Felder – hier werden deine Methoden zugewiesen
         // -----------------------------------------------------------------------
 
-        public static TargetTrackControll? CheckTrackLength = (train, value) => { Console.WriteLine(train.Length <= value ? $"OK\t- Lokomotive {train.Type} passt auf das Gleis ({train.Length}m)." : $"X\t- Lokomotive {train.Type} passt NICHT auf das Gleis.\tBenötigt min. {train.Length}m."); };
+        public static TargetTrackControll? CheckTrackLength = (train, value) => { 
+                                                                                Console.WriteLine(train.Length <= value 
+                                                                                    ? $"OK\t- Lokomotive {train.Type} passt auf das Gleis ({train.Length}m)." 
+                                                                                    : $"X\t- Lokomotive {train.Type} passt NICHT auf das Gleis.\tBenötigt min. {train.Length}m."); 
+                                                                                };
                                                                                                                                     // ternäre operatoren ersetzen kein if-else, davor hatte ich: 
                                                                                                                                     //{ train.length <= value ? Console.WriteLine("passt") : Console.WriteLine("passt nicht") }
                                                                                                                                     // ternäre operatoren können nur Werte zurückgeben, aber keine Anweisungen ausführen. 100% verstanden hab ich es trotzdem noch nicht
